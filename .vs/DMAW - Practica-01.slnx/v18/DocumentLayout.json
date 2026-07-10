@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10CC4233-1E80-4268-92EE-594F3EFE1BA2}|DMAW - Practica-01.csproj|c:\\users\\jimmy\\documents\\universidad - ciclo viii\\desarrollo multiplataforma de aplicaciones web\\dmaw - practica-01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10CC4233-1E80-4268-92EE-594F3EFE1BA2}|DMAW - Practica-01.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-10T04:31:48.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
