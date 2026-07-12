@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DMAW - Practica-01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55e40c4aab14977a31ccf96d00916ef40faa4bfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("DMAW - Practica-01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DMAW - Practica-01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,99 @@
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\appsettings.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.staticwebassets.runtime.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.staticwebassets.endpoints.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.exe
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.deps.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.runtimeconfig.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.dll
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\bin\Debug\net10.0\DMAW - Practica-01.pdb
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.AssemblyInfoInputs.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.AssemblyInfo.cs
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.csproj.CoreCompileInputs.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.RazorAssemblyInfo.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.RazorAssemblyInfo.cs
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.sourcelink.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\scopedcss\bundle\DMAW - Practica-01.styles.css
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\scopedcss\projectbundle\DMAW - Practica-01.bundle.scp.css
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\2ij6fsfwav-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\0z9u40zt0m-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\5hhpmo8y70-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\4j5oy0xh9c-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\09mi5r1it6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\v4cw48p1vi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\mvbu4mihwx-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\cd8mrx30y4-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\9287eqpg32-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\xpnik90990-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\v6e2sxrc23-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\dj7htdr84h-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\kzjtd3g6wf-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\kn4wddkiti-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\296qu3d9nh-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\6kqrmgxmgu-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\blg2os3i6g-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\f4506g4ppa-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\vhg1c8x41b-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\aqny676rq1-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\22jw0fyo5e-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\f78m7hk5uz-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\eblr0uealj-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\1nyuhg8m2j-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\aldyrhcvsl-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\zorz8kcjxq-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\j5embb3ka0-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\ozhms5jc8j-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\31awumlq5b-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\hj0wjybb0l-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\lu4gsncj28-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\jxjxjumpnr-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\cl5pk9txss-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\5rejweitum-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\6wldficp4b-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\9tej2osavp-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\7oi22cnblb-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\55xl5w6df6-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\hu6epv6s8s-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\lwznu6njxs-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\v17ulsf3qn-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\tlnvjcvpn8-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\n004nv8mwg-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\ki2oi7edim-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\uludbtdb3t-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\0200o1dv5b-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\plyacw26i6-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\li39yazqyu-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\zusnklzxeq-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\eucv4fs8ml-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\5bm5bhmdgi-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\6sr8nj3oxr-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\tuxl2f1bwt-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\hkzsuzspjk-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\o120hej3mq-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\44hzgpsiak-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\h2sob89m0i-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\8a2o3g7g9v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\s5a54robhf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\jrzb8nytxq-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\37ngyuzhf0-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\iocrpi2h1q-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\lxmt5iyla1-{0}-k155ntqtr5-k155ntqtr5.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\compressed\rza9c1kxlv-{0}-k155ntqtr5-k155ntqtr5.gz
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.dll
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\refint\DMAW - Practica-01.dll
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.pdb
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\DMAW - Practica-01.genruntimeconfig.cache
+C:\Users\Jimmy\Documents\Universidad - Ciclo VIII\Desarrollo Multiplataforma de Aplicaciones Web\DMAW - Practica-01\obj\Debug\net10.0\ref\DMAW - Practica-01.dll

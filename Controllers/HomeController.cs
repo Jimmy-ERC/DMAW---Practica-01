@@ -8,6 +8,10 @@ namespace DMAW___Practica_01.Controllers
     {
         public IActionResult Index()
         {
+            ViewBag.nombre = "Jimmy Ernesto Ramos Castaneda";
+            ViewBag.carrera = "Ingenieria en Desarrollo de Software";
+            ViewBag.asignatura = "Desarrollo de Aplicaciones Multiplataforma Web";
+
             return View();
         }
 

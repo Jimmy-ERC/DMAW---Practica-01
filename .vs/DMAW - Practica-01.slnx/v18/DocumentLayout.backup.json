@@ -1,12 +1,54 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85DBD007-FF58-84AC-43D2-6D03CD1CD1D4}|DMAW - Practica-01.csproj|c:\\users\\jimmy\\documents\\universidad - ciclo viii\\desarrollo multiplataforma de aplicaciones web\\dmaw - practica-01\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85DBD007-FF58-84AC-43D2-6D03CD1CD1D4}|DMAW - Practica-01.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85DBD007-FF58-84AC-43D2-6D03CD1CD1D4}|DMAW - Practica-01.csproj|c:\\users\\jimmy\\documents\\universidad - ciclo viii\\desarrollo multiplataforma de aplicaciones web\\dmaw - practica-01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85DBD007-FF58-84AC-43D2-6D03CD1CD1D4}|DMAW - Practica-01.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-10T04:36:50.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Jimmy\\Documents\\Universidad - Ciclo VIII\\Desarrollo Multiplataforma de Aplicaciones Web\\DMAW - Practica-01\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T04:36:39.906Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

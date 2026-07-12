@@ -1,8 +1,65 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "¡Bienvenido!";
+    var nombre = ViewBag.nombre;
+    var carrera = ViewBag.carrera;
+    var asignatura = ViewBag.asignatura;
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5">
+    <h1 class="display-4 text-center mb-5">Bienvenido</h1>
+
+    <div class="row">
+        <div class="col-md-4 text-center">
+            <img src="/images/img-tecnologia.png" class="img-fluid rounded shadow" width="250" alt="Foto relacionada a tecnología."/>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card p-4 shadow-sm">
+                <p><strong>Nombre:</strong> <span class="fw-bold">@nombre</span></p>
+                <p><strong>Carrera:</strong> <span class="fw-bold">@carrera</span></p>
+                <p><strong>Asignatura:</strong> <span class="fw-bold">@asignatura</span></p>
+                <p class="text-muted"><small>Fecha y hora actual: @DateTime.Now</small></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h2 class="mb-3">Sobre mí</h2>
+
+    <p>
+        Soy Jimmy, estudiante de 4to año de @carrera, actualmente estoy trabajando en una compañia llamada Lebbel, 
+        me gusta la programación y la lectura, actualmente mis libros favoritos son los de la saga de Harry Potter.
+    </p>
+</div>
+
+<div class="container mt-5">
+    <h2 class="mb-3">Libros que me gustaría leer antes de que termine 2026</h2>
+    <ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            Metro 2033
+            <span class="badge bg-success rounded-pill">Distopía</span>
+        </li>
+
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            Fahrenheit 451
+            <span class="badge bg-success rounded-pill">Distopía</span>
+        </li>
+
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            Harry Potter y las Reliquias de la Muerte
+            <span class="badge bg-success rounded-pill">Fantasía</span>
+        </li>
+
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            El nombre del viento
+            <span class="badge bg-success rounded-pill">Fantasía</span>
+        </li>
+    </ul>
+
+    <div class="text-center mt-3">
+        <a href="https://github.com/Jimmy-ERC/DMAW---Practica-01" class="btn btn-primary mt-2" target="_blank">
+            Ver mi repositorio en GitHub
+        </a>
+    </div>
 </div>
